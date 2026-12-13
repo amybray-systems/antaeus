@@ -14,4 +14,4 @@ All resources are intended for educational and professional reference purposes.
 
 ---
 
-**Antaeus — Knowledge is strength.**
+**Antaeus ~ Knowledge is strength.**
