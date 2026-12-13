@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "articles": [
+    {
+      "id": "antaeus-retirement-fundamentals",
+      "title": "401(k) Administration Fundamentals",
+      "domain": "HR Operations",
+      "category": "Retirement Plans",
+      "topic": "401(k)",
+      "body": "Scope\nTraditional and safe harbor 401(k) plans; individual plan provisions govern eligibility and available features.\n\nContribution types\nEmployee elective deferrals may be pre-tax or designated Roth if offered. Employer matching and nonelective contributions are separate sources. Voluntary after-tax contributions may be available under plan terms.\n\nAdministrative lifecycle\nConfirm eligibility and elections; configure payroll deductions; transmit contributions; reconcile posting; monitor limits and exceptions. Maintain evidence and assign responsibility for corrections.\n\nIllustrative example\nA fictional employee earns $2,000 and elects 5% deferral: $100 is withheld. Any employer contribution depends on the plan formula. Verify eligible compensation and posting separately.\n\nControl questions\nWhich plan document governs? Which compensation definition applies? Who reviews rejected records and confirms resolution?",
+      "tags": "401(k), retirement",
+      "sourceIds": [
+        "IRS-101",
+        "DOL-101"
+      ],
+      "resource": "knowledge/resources/401k-fundamentals.pdf",
+      "status": "Pending verification",
+      "publication": "Pending review",
+      "review": "2027-12-13"
+    },
+    {
+      "id": "antaeus-annual-limits",
+      "title": "2026–2027 Contribution Limits",
+      "domain": "HR Operations",
+      "category": "Retirement Plans",
+      "topic": "Annual Limits",
+      "body": "Annual comparison\n2026 / 2027: elective deferral $24,500 / $25,500; standard catch-up $8,000 / $8,500; ages 60–63 catch-up $11,250 / $11,750; annual additions $72,000 / $75,000; compensation cap $360,000 / $375,000.\n\nRoth catch-up threshold\nFor 2026 contributions, applicable 2025 wages must exceed $150,000 to trigger the rule. For 2027 contributions, applicable 2026 wages must exceed $155,000.\n\nInterpretation\nAnnual additions generally include employee and employer contributions, excluding eligible catch-up amounts, and are limited by compensation. The enhanced catch-up replaces the standard catch-up, not adds to it.\n\nIllustrative example\nA participant turning 61 in 2027 may generally defer $37,250 if eligible and permitted. A participant turning 64 uses the standard age-50 catch-up limit.\n\nMaintenance\nRetain historical limits; review new IRS cost-of-living guidance annually. 2027 values apply beginning January 1, 2027.",
+      "tags": "401(k), retirement",
+      "sourceIds": [
+        "IRS-101",
+        "IRS-102",
+        "IRS-103",
+        "IRS-104"
+      ],
+      "resource": "knowledge/resources/2026-2027-contribution-limits.pdf",
+      "status": "Pending verification",
+      "publication": "Pending review",
+      "review": "2027-12-13"
+    },
+    {
+      "id": "antaeus-roth-catch-up",
+      "title": "SECURE 2.0: Mandatory Roth Catch-Up",
+      "domain": "HR Operations",
+      "category": "Retirement Plans",
+      "topic": "SECURE 2.0",
+      "body": "Rule\nBeginning in 2026, covered catch-up contributions must be designated Roth for participants whose applicable prior-year wages with the sponsoring employer exceed the indexed threshold. Regular deferrals are not automatically subject to this requirement.\n\nThresholds\n2026: prior-year wages greater than $150,000. 2027: prior-year wages greater than $155,000. Use applicable Social Security wages under section 3121(a), not current salary or household income.\n\nIllustrative example\nAn eligible participant with $160,000 in applicable 2026 wages generally must make 2027 catch-up contributions as Roth. Exactly $155,000 does not exceed the 2027 threshold.\n\nOperational controls\nValidate prior-year wage data and age eligibility; test payroll treatment of catch-up amounts; reconcile contribution sources; escalate missing wage history and unusual employer arrangements.\n\nScope caveat\nEmployer aggregation, plan design, correction rules and regulatory transition provisions require separate review with qualified plan advisers.",
+      "tags": "401(k), retirement",
+      "sourceIds": [
+        "IRS-104",
+        "IRS-103"
+      ],
+      "resource": "knowledge/resources/secure-2-roth-catch-up.pdf",
+      "status": "Pending verification",
+      "publication": "Pending review",
+      "review": "2027-12-13"
+    },
+    {
+      "id": "antaeus-participant-loans",
+      "title": "401(k) Participant Loan Administration",
+      "domain": "HR Operations",
+      "category": "Retirement Plans",
+      "topic": "Participant Loans",
+      "body": "Availability\nLoans are optional plan features. Review plan terms before determining eligibility, available amounts and repayment conditions.\n\nAmount and term\nGenerally the statutory ceiling is the lesser of $50,000 or the greater of $10,000 and half the vested balance, subject to prior outstanding loan adjustments and plan restrictions. The $10,000 exception is not mandatory. Repayment generally spans no more than five years, with a principal-residence exception.\n\nRepayment\nPayments generally include principal and interest, are substantially level and occur at least quarterly. Loan repayments are not contributions. Leave and military service exceptions may apply.\n\nIllustrative example\nWith $40,000 vested and no prior loans, the ordinary statutory maximum is $20,000, subject to plan terms.\n\nControls\nTrack loan identifiers, scheduled installments, actual deductions and posted payments. Verify payoff before stopping deductions. Escalate defaults, offsets and tax reporting questions.",
+      "tags": "401(k), retirement",
+      "sourceIds": [
+        "IRS-105"
+      ],
+      "resource": "knowledge/resources/participant-loans.pdf",
+      "status": "Pending verification",
+      "publication": "Pending review",
+      "review": "2027-12-13"
+    },
+    {
+      "id": "antaeus-reconciliation",
+      "title": "Retirement Plan Contribution Reconciliation",
+      "domain": "Operational Excellence",
+      "category": "Controls",
+      "topic": "Reconciliation",
+      "body": "Purpose\nThis independently designed framework compares expected, withheld, transmitted and posted amounts. It is a suggested control, not a mandated reconciliation procedure.\n\nWorkflow\nDefine pay period and population; match stable participant identifiers and contribution sources; compare payroll totals with transmission and posting records; isolate rejected or unmatched transactions.\n\nIllustrative example\nFictional payroll withholds $500 and the recordkeeper posts $480. Investigate the $20 difference using transaction evidence; do not assume a refund or additional deposit is appropriate before establishing the cause.\n\nTimeliness\nParticipant contributions must be deposited promptly when reasonably separable from employer assets. The general outer limit is not a routine deadline; a seven-business-day safe harbor applies to qualifying small plans.\n\nClosure\nAssign an owner, document evidence and approved corrective action, verify the final posting and retain a review trail. Escalate potential late deposits or lost earnings to qualified advisers.",
+      "tags": "401(k), retirement",
+      "sourceIds": [
+        "DOL-101"
+      ],
+      "resource": "knowledge/resources/contribution-reconciliation.pdf",
+      "status": "Pending verification",
+      "publication": "Pending review",
+      "review": "2027-12-13"
+    }
+  ],
+  "sources": [
+    {
+      "id": "IRS-101",
+      "title": "IRS contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits"
+    },
+    {
+      "id": "IRS-102",
+      "title": "IRS 2027 announcement",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+    },
+    {
+      "id": "IRS-103",
+      "title": "IRS Notice 2026-66 (Bulletin 2026-48)",
+      "url": "https://www.irs.gov/irb/2026-48_irb"
+    },
+    {
+      "id": "IRS-104",
+      "title": "IRS catch-up contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions"
+    },
+    {
+      "id": "IRS-105",
+      "title": "IRS plan loan FAQs",
+      "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans"
+    },
+    {
+      "id": "DOL-101",
+      "title": "DOL retirement plans and ERISA FAQs",
+      "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/retirement-plans-and-erisa"
+    }
+  ],
+  "history": []
+}
