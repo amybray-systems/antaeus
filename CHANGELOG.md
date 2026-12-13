@@ -1,9 +1,15 @@
 # Antaeus — Changelog
 
-## v1.2.1 — Readability refinement (pending acceptance)
+## v1.3 — Automatic published library loading (pending browser acceptance)
+- Load knowledge/retirement-library.json on HTTP(S) startup.
+- Add new articles and sources without overwriting existing records; skip duplicate articles and conflicting source references.
+- Preserve pending verification status, record changes in import history, and report load failures.
+- Manual import remains available for reviewed updates.
+
+## v1.2.1 — Readability refinement (accepted)
 - Increased main text and controls to 18px, article headings to 22px, metadata to 16px and footer text to 15px.
 - Increased main line spacing and search placeholder contrast.
-- Preserved application logic and dialog styling. JavaScript syntax checked; browser acceptance pending.
+- Preserved application logic and dialog styling. JavaScript syntax checked; browser appearance accepted by user.
 
 ## v1.2 — Typography and readability
 - Increased main text to 16px, article headings to 20px and metadata to 14px.
@@ -19,7 +25,7 @@
 - Local browser storage, duplicate review and revision handling.
 
 ## Known limitations
-- Published knowledge library requires manual import.
+- Automatic loading currently targets the retirement library only; existing records require manual review for updates.
 - Retirement articles remain pending verification.
 - Formal accessibility and full production regression testing remain pending.
 
