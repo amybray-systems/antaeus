@@ -1,10 +1,16 @@
 # Antaeus — Changelog
 
-## v1.3.1 — Accessibility remediation (candidate)
+## v1.3.2 — Clear filters (candidate)
+- Add a secondary Clear filters button that resets search and all four dropdowns without modifying stored knowledge.
+- Maintain a 44px minimum target height and visible keyboard focus.
+- Browser acceptance and regression testing pending.
+
+## v1.3.1 — Accessibility remediation (deployed)
 - Associate Domain, Category, Topic and Verification labels with their select controls (DEF-002).
 - Correct main article heading hierarchy from H3 to H2, retaining existing CSS (DEF-003).
 - Embed a Solid Blue diamond favicon (DEF-001).
-- Production Lighthouse retest and regression testing pending.
+- Production desktop Lighthouse retest: performance 100, accessibility 100, best practices 100, SEO 91; DevTools reported no issues.
+- Duplicate import review still offers Skip; final regression and dialog contrast testing pending.
 
 ## v1.3 — Automatic published library loading (browser acceptance completed)
 - Load knowledge/retirement-library.json on HTTP(S) startup.
